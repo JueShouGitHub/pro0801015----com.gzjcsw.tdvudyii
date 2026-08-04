@@ -13,7 +13,9 @@
     "react-native-play-install-referrer": "^1.1.9",
     "react-native-safe-area-context": "~5.7.0",
     "react-native-webview": "13.16.1",
-    "react-native-progress": "^5.0.1"
+    "react-native-progress": "^5.0.1",
+    "react-native-adjust": "^5.6.0",
+    "react-native-device-info": "^15.0.2"
   },
   "scripts": {
     "start": "expo start",
